@@ -22,12 +22,6 @@ O domínio é o mesmo do curso: a **API de locação whitelabel** (`usuarios`, `
 
 Na tela **Início** os alunos colocam o nome e baixam a **evidência (.txt)** com o progresso de cada estação e as últimas requisições.
 
-## Usar e publicar
-
-- Offline: abra `index.html` com dois cliques (Chrome ou Edge atualizados, com WebGL).
-- GitHub Pages: envie todo o conteúdo desta pasta para um repositório e ative *Settings → Pages → Deploy from a branch (main, /root)*.
-- Links diretos: `index.html?aula=1` a `?aula=4`.
-
 ## Editar
 
 Textos, desafios, a fala da cliente, as decisões da funcionalidade, os mutantes e os incidentes ficam em `dados.js` (não precisa recompilar). O código-fonte está em `codigo-fonte/`; para recompilar: `cd codigo-fonte && npm install && npm run build`. Feito com [three.js](https://threejs.org/) (licença MIT em `js/LICENSE-three.js.txt`).
