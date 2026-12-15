@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intensivo Backend 3D – INF8</title>
+  <meta name="description" content="Aula intensiva em 3D: o dia a dia de um dev backend (requisição, camadas, nova funcionalidade, testes, bugs e deploy), com ponte para FastAPI.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/backend.css">
+</head>
+<body data-aula="inicio">
+  <header id="top">
+    <div class="brand">⚡ Intensivo <b>Backend</b> · INF8</div>
+    <nav id="tabs">
+      <button data-go="inicio">🏠 Início</button>
+      <button data-go="1">🏗️ 1 Requisição</button>
+      <button data-go="2">🧩 2 Funcionalidade</button>
+      <button data-go="3">🧪 3 Testes</button>
+      <button data-go="4">🚨 4 Plantão</button>
+    </nav>
+    <button id="btnHelp" title="Ajuda">❔</button>
+  </header>
+  <main id="wrap">
+    <aside id="panel"></aside>
+    <section id="stage">
+      <div id="view">
+        <button id="btnCam" title="Reenquadrar a cena">🎥</button>
+        <div id="tip" hidden></div>
+      </div>
+    </section>
+  </main>
+  <div id="toasts"></div>
+  <div id="modal" hidden></div>
+  <div id="loading"><div class="box"><div class="spin"></div>Carregando a cidade da API…</div></div>
+  <noscript>Este laboratório precisa de JavaScript ativado.</noscript>
+  <script src="dados.js"></script>
+  <script src="js/backend.min.js"></script>
+</body>
+</html>

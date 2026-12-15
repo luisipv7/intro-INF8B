@@ -1,0 +1,8 @@
+{
+  "name": "intensivo-backend-3d",
+  "private": true,
+  "description": "Código-fonte do Intensivo Backend 3D (INF8). O site usa o arquivo já compilado em ../js/backend.min.js.",
+  "scripts": { "build": "esbuild main.js --bundle --format=iife --minify --target=es2019 --outfile=../js/backend.min.js" },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
